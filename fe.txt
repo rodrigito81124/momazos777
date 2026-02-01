@@ -1,0 +1,16 @@
+<?php
+include "config.php";
+if(!isset($_SESSION["user"])) header("Location: login.php");
+?>
+
+<form action="subir.php" method="POST" enctype="multipart/form-data">
+  <input type="file" name="imagen" required>
+  <button>Publicar</button>
+</form>
+
+<?php
+$res = $conn->query("SELECT * FROM publicaciones ORDER BY id DESC");
+while($p = $res->fetch_assoc()):
+?>
+  <img src="uploads/<?= $p["imagen"] ?>" width="300"><br>
+<?php endwhile; ?>

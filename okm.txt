@@ -1,0 +1,19 @@
+<?php
+include "config.php";
+
+if($_POST){
+  $user = $_POST["usuario"];
+  $email = $_POST["email"];
+  $pass = password_hash($_POST["password"], PASSWORD_DEFAULT);
+
+  $conn->query("INSERT INTO usuarios VALUES (null,'$user','$email','$pass')");
+  header("Location: login.php");
+}
+?>
+
+<form method="POST">
+  <input name="usuario" placeholder="Usuario" required>
+  <input name="email" type="email" placeholder="Email" required>
+  <input name="password" type="password" placeholder="Contraseña" required>
+  <button>Registrarse</button>
+</form>

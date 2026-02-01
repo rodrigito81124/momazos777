@@ -1,0 +1,30 @@
+<?php include "config.php"; ?>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>momazos777</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+  <h1>momazos777</h1>
+  <nav>
+    <?php if(isset($_SESSION["user"])): ?>
+      <a href="publicaciones.php">Publicaciones</a>
+      <a href="logout.php">Salir</a>
+    <?php else: ?>
+      <a href="login.php">Login</a>
+      <a href="registro.php">Registro</a>
+    <?php endif; ?>
+  </nav>
+</header>
+
+<main>
+  <h2>Bienvenido a momazos777</h2>
+  <p>Comparte tus momazos con el mundo 😈</p>
+</main>
+
+</body>
+</html>

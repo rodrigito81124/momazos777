@@ -1,0 +1,12 @@
+momazos777/
+│
+├── index.php
+├── login.php
+├── registro.php
+├── logout.php
+├── publicaciones.php
+├── subir.php
+├── config.php
+├── estilos.css
+└── uploads/
+

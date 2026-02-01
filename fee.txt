@@ -1,0 +1,12 @@
+<<?php
+include "config.php";
+
+$img = $_FILES["imagen"]["name"];
+$tmp = $_FILES["imagen"]["tmp_name"];
+
+move_uploaded_file($tmp, "uploads/".$img);
+
+$uid = $_SESSION["user"]["id"];
+$conn->query("INSERT INTO publicaciones VALUES (null,'$img','$uid',NOW())");
+
+header("Location: publicaciones.php");

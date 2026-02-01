@@ -1,0 +1,22 @@
+<?php
+include "config.php";
+
+if($_POST){
+  $email = $_POST["email"];
+  $pass = $_POST["password"];
+
+  $res = $conn->query("SELECT * FROM usuarios WHERE email='$email'");
+  $user = $res->fetch_assoc();
+
+  if($user && password_verify($pass, $user["password"])){
+    $_SESSION["user"] = $user;
+    header("Location: publicaciones.php");
+  }
+}
+?>
+
+<form method="POST">
+  <input name="email" type="email" placeholder="Email">
+  <input name="password" type="password" placeholder="Contraseña">
+  <button>Entrar</button>
+</form>
