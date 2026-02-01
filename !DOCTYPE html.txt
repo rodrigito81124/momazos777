@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>momazos777</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo a {
+      color: #00ffcc;
+      font-size: 22px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 20px;
+      display: none;
+    }
+
+    section:target {
+      display: block;
+    }
+
+    section:first-of-type {
+      display: block;
+    }
+
+    form input, form button {
+      display: block;
+      margin: 10px 0;
+      padding: 8px;
+      width: 250px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <a href="#sobre-mi">momazos777</a>
+  </div>
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#publicaciones">Publicaciones</a>
+    <a href="#cuenta">Cuenta</a>
+  </nav>
+</header>
+
+<section id="sobre-mi">
+  <h1>Sobre mí</h1>
+  <p>
+    Aquí puedes escribir información sobre ti, tus gustos,
+    lo que haces o lo que quieras compartir.
+  </p>
+</section>
+
+<section id="publicaciones">
+  <h1>Publicaciones</h1>
+  <form>
+    <input type="file" accept="image/*,video/*">
+    <button type="submit">Publicar</button>
+  </form>
+  <p>Aquí aparecerán las imágenes o videos de los usuarios.</p>
+</section>
+
+<section id="cuenta">
+  <h1>Cuenta</h1>
+
+  <h2>Iniciar sesión</h2>
+  <form>
+    <input type="email" placeholder="Correo" required>
+    <input type="password" placeholder="Contraseña" required>
+    <button type="submit">Entrar</button>
+  </form>
+
+  <h2>Crear cuenta</h2>
+  <form>
+    <input type="text" placeholder="Nombre de usuario" required>
+    <input type="email" placeholder="Correo" required>
+    <input type="password" placeholder="Contraseña" required>
+    <button type="submit">Registrarse</button>
+  </form>
+</section>
+
+</body>
+</html>
